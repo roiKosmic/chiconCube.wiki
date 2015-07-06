@@ -1,3 +1,4 @@
+## Led Group Concept
 A chic'on Smart lamp is made of led Group.
 A Led Group is made of at least one LED.
 
@@ -13,4 +14,11 @@ This three type of Led group has the following capabilities:
 * LTYPE_BLINKING
 * LTYPE_BRIGHTNESS
 
-For example the Chicon Cube I have made as three LHWTYPE_FADDING led group. Each group is made of a single RGB led.
+For example the Chicon Cube I have made has three LHWTYPE_FADDING led group. Each group is made of a single RGB led.
+
+## Adapting the code to your lamp
+
+Once you have defined how many led Group you have and their respected type, you will have to update the initLED() fonction of the ledProcessing.ino file. And all the subfunction to make them react as they should.
+<BR>
+You will also need to update the MAXLED parameter on chiconWifiPWDM_NOSD.ino
+
