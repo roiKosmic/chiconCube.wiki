@@ -59,7 +59,7 @@ A Service is made of:
 
 When a service is configured, your lamp will set the following attributes:  
 * Which led group are part of this service (updating its Led Group Table)
-* For each Led Group part of this service, the service type of the Led Group.
+* For each Led Group part of this service, the service type of the Led Group.   
 When a service is run, your lamp will set the following attributes:
 * Values of each Led Group configured within the service.
 
