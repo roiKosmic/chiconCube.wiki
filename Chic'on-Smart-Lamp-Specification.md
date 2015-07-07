@@ -45,7 +45,11 @@ LHWTYPE_BINARY   |      x       |                |               |       x      
 `Note: The Chicon cube is made of LHWTYPE_FADDING led group, it has all capabilities.`
 
 ## Service concept
-
+A Service is an application configured for your lamp that runs periodically on the chicon application server.   
+A Service is made of:
+* An id : To identify locally the service
+* A led Group Table
+* A run frequency
 
 ## Basic Algorithm
 The following schematic shows the algorithm in place in the Chicon Cube. It can be reuse for your own lamp.  
