@@ -52,15 +52,15 @@ A Led Group is made of:
 * Values : to know how to display (color/bightness/blinking...)
 
 Constant values - you must use those values
-#define LTYPE_BINARY       1  
-#define LTYPE_TRICOLOR     2  
-#define LTYPE_FADDING      4  
-#define LTYPE_BLINKING     8  
-#define LTYPE_BRIGHTNESS   16  
+\#define LTYPE_BINARY       1  
+\#define LTYPE_TRICOLOR     2  
+\#define LTYPE_FADDING      4  
+\#define LTYPE_BLINKING     8  
+\#define LTYPE_BRIGHTNESS   16  
 
-#define LHWTYPE_FADDING      31  
-#define LHWTYPE_TRICOLOR     11  
-#define LHWTYPE_BINARY       25   
+\#define LHWTYPE_FADDING      31  
+\#define LHWTYPE_TRICOLOR     11  
+\#define LHWTYPE_BINARY       25   
 
 
 ## Service concept
