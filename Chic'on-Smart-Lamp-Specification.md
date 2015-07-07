@@ -76,8 +76,10 @@ The following schematic shows the algorithm in place in the Chicon Cube. It can 
 * Main loop : This loop runs for ever.
 * Config Request : If your service table is not configure, your lamp needs to ask its configuration to the Chic'on server. Look at the [[Chic'on Smart Lamp Protocol description]] for more information
 * Run Service Request : If a service timer expired, it means your lamp need to run it. Your lamp will ask the server to run the application and will wait the response back. Look at the [[Chic'on Smart Lamp Protocol description]] for more information.
-* Process Led Group: During this phase, your lamp go throug each service and looks at its type and values to set led group colors/brightness/blink...
+* Process Led Group: During this phase, your lamp go throug each service and looks at its type and values to set led group colors/brightness/blink...    
 
+The following schematic shows how the selection button works:
+![Basic Selection Algorithm](https://github.com/roiKosmic/chiconCube/blob/master/wiki/chicon%20Basic%20selection%20algorithm.png)
 
 ## Adapting the code to your lamp
 
