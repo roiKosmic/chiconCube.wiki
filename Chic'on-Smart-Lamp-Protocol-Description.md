@@ -4,8 +4,8 @@ The protocol is a simple client/server protocol based on HTTP.
 
 To be allowed to speak with the required Chic'on server web service, you lamp will need to provide its Magic Number. The magic number is assigned by the server when you add the device to your account (send by mail).
 
-## Requests type
-### Config Request
+## 1. Requests type
+### 1.1 Config Request
 This request is made by a chic'on lamp to retrieve its configuration (associated services, leg group assignment...). It must be done at least at boot time.  
 
              | Parameter name | Parameter value |
@@ -16,7 +16,7 @@ config flag  |     cfg        |     null        |
 Example:   
 >GET hdwWS.php?mn=eadfsf75afefefs&cfg
 
-### Run Service request
+### 1.2 Run Service request
 This request is made by a chic'on lamp to ask Chic'on server to run the service. It should be triggered when the service timer expired. Indeed a service is configured with a define run frequency/
 
              | Parameter name | Parameter value |
