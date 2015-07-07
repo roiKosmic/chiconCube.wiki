@@ -72,3 +72,24 @@ Led Group Table description, for each Led Group:
 
 Example:
 >{"srvconfig":[{"id":49,"led":[{"id":1,"type":2}],"freq":300000},{"id":58,"led":[{"id":2,"type":4}],"freq":60000},{"id":60,"led":[{"id":3,"type":4}],"freq":120000}]}
+
+### Run Service response
+Server will send following JSON string to a run Service request:
+* Key : "srvset" to tell its a Run Service response
+* Value: service response object
+
+Service response object description
+* Key : "id"
+* Value: Id of the service concerned by this response
+* Key: "led"
+* Value: A table of led Group value object 
+
+Led Group Value object description
+* Key : "id"
+* Value: Id of the led Group/
+* Key : "Value"
+* Value : An table of maximum 4 integer telling how the led Group should react. Depending on the Led Group service type, the value will be interpreted differently.
+
+Example
+>{"srvset":{"id":60,"led":[{"id":3,"value":[1000]}]}}
+
