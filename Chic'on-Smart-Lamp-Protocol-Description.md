@@ -44,3 +44,8 @@ In case of error server will send following JSON string:
 {'error':'\<Error description\>'}
 Example:   
 >{'error':'Bad arguments'}
+
+### Config Response
+Server will send the following JSON string to a config request:
+Example:
+>{"srvconfig":[{"id":49,"led":[{"id":1,"type":2}],"freq":300000},{"id":58,"led":[{"id":2,"type":4}],"freq":60000},{"id":60,"led":[{"id":3,"type":4}],"freq":120000}]}
