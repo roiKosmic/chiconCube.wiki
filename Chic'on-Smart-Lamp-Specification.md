@@ -50,6 +50,7 @@ LHWTYPE_BINARY   |      x       |                |               |       x      
 ## Basic Algorithm
 
 
+
 ## Adapting the code to your lamp
 
 Once you have defined how many led Group you have and their respected type, you will have to update the initLED() fonction of the ledProcessing.ino file. And all the subfunction to make them react as they should.
