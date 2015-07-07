@@ -8,8 +8,12 @@ This request is made by a chic'on lamp to retrieve its configuration (associated
 
              | Parameter name | Parameter value |
 -------------|----------------|-----------------|
-Magic number |     mn         |    <string>     |
+Magic number |     mn         |    \<string\>   |
 -------------|----------------|-----------------|
+config flag  |     cfg        |     null        |
+
+Example:   
+>GET hdwWS.php?mn=eadfsf75afefefs&cfg
 
 
 A chic'on Lamp should work as this:
