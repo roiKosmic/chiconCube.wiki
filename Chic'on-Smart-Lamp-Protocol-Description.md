@@ -41,11 +41,29 @@ Example:
 ## Response type
 ### Error
 In case of error server will send following JSON string:
-{'error':'\<Error description\>'}
+* Key : "error" to indicate an error occured.
+* Value: error description.    
 Example:   
 >{'error':'Bad arguments'}
 
 ### Config Response
-Server will send the following JSON string to a config request:
+Server will send the following JSON string to a config request:   
+* Key : "srvconfig" to indicate its a config response.
+* value : A table of all configured services.  
+
+Service Table description, for each service:
+* Key : "id"
+* Value: Id of the service
+* Key : "Led"
+* Value: A table of led Group assign to this service
+* Key : "freq"
+* Value: Frequency in millisecond service should be run
+
+Led Group Table description, for each Led Group:
+* Key : "id"
+* Value : Id of the Led Group
+* Key : "type"
+* Value : type of led within the service (LTYPE_BINARY |  LTYPE_TRICOLOR | LTYPE_FADDING | LTYPE_BLINKING | LTYPE_BRIGHTNESS)
+
 Example:
 >{"srvconfig":[{"id":49,"led":[{"id":1,"type":2}],"freq":300000},{"id":58,"led":[{"id":2,"type":4}],"freq":60000},{"id":60,"led":[{"id":3,"type":4}],"freq":120000}]}
