@@ -1,3 +1,6 @@
+The following instructable shows how to build the Chic'on cube. But you may prefer build your own Chic'on smartlamp with more or less LEDs, better design...
+As soon as your follow those specifications, it will work.
+
 ## What make a Chic'on smart lamp
 A Chic'on smart lamp requires the following things:
 * Physical requirements
