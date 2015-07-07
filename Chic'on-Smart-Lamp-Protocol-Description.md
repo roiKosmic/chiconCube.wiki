@@ -39,3 +39,8 @@ Example:
 >GET hdwWS.php?mn=eadfsf75afefefs&led=1
 
 ## Response type
+### Error
+In case of error server will send following JSON string:
+{'error':'\<Error description\>'}
+Example:   
+>{'error':'Bad arguments'}
