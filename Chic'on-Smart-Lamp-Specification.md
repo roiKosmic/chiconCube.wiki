@@ -25,7 +25,7 @@ This three type of Led group has the following capabilities:
 * LTYPE_BLINKING
 * LTYPE_BRIGHTNESS
 
-For example the Chicon Cube I have made has three LHWTYPE_FADDING led group. Each group is made of a single RGB led.
+`Note: The Chicon Cube has three LHWTYPE_FADDING led group. Each group is made of a single RGB led.`
 
 The following table shows the relationship between Led Group Type and their capabilities:  
 
@@ -35,7 +35,7 @@ LHWTYPE_FADDING  |      x       |       x        |       x       |       x      
 LHWTYPE_TICOLOR  |      x       |       x        |               |       x        |       x
 LHWTYPE_BINARY   |      x       |                |               |       x        |       
 
-For example, as the Chicon cube is made of LHWTYPE_FADDING led group, it has all capabilities.
+`Note: The Chicon cube is made of LHWTYPE_FADDING led group, it has all capabilities.`
 
 ## Service concept
 
