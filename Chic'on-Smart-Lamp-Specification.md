@@ -53,3 +53,5 @@ LHWTYPE_BINARY   |      x       |                |               |       x      
 Once you have defined how many led Group you have and their respected type, you will have to update the initLED() fonction of the ledProcessing.ino file. And all the subfunction to make them react as they should.
 <BR>
 You will also need to update the MAXLED parameter on chiconWifiPWDM_NOSD.ino
+
+## Server side updates
