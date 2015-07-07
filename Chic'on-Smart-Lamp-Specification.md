@@ -81,8 +81,18 @@ The following schematic shows the algorithm in place in the Chicon Cube. It can 
 
 ## Adapting the code to your lamp
 
-Once you have defined how many led Group you have and their respected type, you will have to update the initLED() fonction of the ledProcessing.ino file. And all the subfunction to make them react as they should.   
-You will also need to update the MAXLED parameter on chiconWifiPWDM_NOSD.ino
+If you build an new type of Chic'on lamp but you keep the same core than the Chic'on cube such as:
+* Arduino + wifi shield
+* Status led
+* Selection button
+
+Then you only need to update few lines of code:
+* Once you have defined how many led Group you have and their respected type, you have to update the initLED() fonction of the ledProcessing.ino file.
+* You  need to update all subfunction of the ledProcessing.ino files
+* You w need to update the MAXLED parameter on chiconWifiPWDM_NOSD.ino
 
 
 ## Server side updates
+Once you have created a new type of Chic'on lamp, you need to contact me if you want your new type of lamp work in the public chic'on server. I will need the following information:
+* Lamp type name (ex : I have alreardy created the Cube)
+* Number and type of Led Group in your lamp
