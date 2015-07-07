@@ -1,6 +1,8 @@
 The protocol is a simple client/server protocol based on HTTP.
 * Request are simple GET request to the chic'on application server
-* Respone are HTTP response with JSON strings.
+* Respone are HTTP response with JSON strings.  
+
+To be allowed to speak with the required Chic'on server web service, you lamp will need to provide its Magic Number. The magic number is assigned by the server when you add the device to your account (send by mail).
 
 ## Requests type
 ### Config Request
