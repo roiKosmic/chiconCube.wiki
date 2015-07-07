@@ -63,7 +63,9 @@ When a service is configured, your lamp will set the following attributes:
 * For each Led Group part of this service, the service type of the Led Group    
 
 When a service is run, your lamp will set the following attributes:
-* Values of each Led Group configured within the service.
+* Values of each Led Group configured within the service.   
+
+Look at the [[Chic'on Smart Lamp Protocol description]] to know how this attributes values are retrieved.
 
 ## Basic Algorithm
 The following schematic shows the algorithm in place in the Chicon Cube. It can be reuse for your own lamp.  
