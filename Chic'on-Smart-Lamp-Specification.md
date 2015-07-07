@@ -1,3 +1,8 @@
+## What make a Chic'on smart lamp
+A Chic'on smart lamp requires the following things:
+* At least one LED Group
+* At least one selection button
+
 ## Led Group Concept
 A chic'on Smart lamp is made of led Group.
 A Led Group is made of at least one LED.
