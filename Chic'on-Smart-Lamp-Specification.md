@@ -1,7 +1,7 @@
 The following instructable shows how to build the Chic'on cube. But you may prefer build your own Chic'on smartlamp with more or less LEDs, better design...
 As soon as your follow those specifications, it will work.
 
-## What make a Chic'on smart lamp
+## 1. What make a Chic'on smart lamp
 A Chic'on smart lamp requires the following things:
 * Physical requirements
     * At least one LED Group
@@ -17,7 +17,7 @@ A Chic'on smart lamp requires the following things:
 `Note : The Chic'on Cube is made of three LED group, a single selection button, Green and red status leds and a wifi connection. It is able to speak with the Chic'on server thanks to its Arduino UNO mother board.`  
 `Note : To have an account to a chic'on application server, you can register for free at http://www.chicon.fr/ or run your own instance. Sources available here`
 
-## Led Group Concept
+## 2. Led Group Concept
 A chic'on Smart lamp is made of led Group.
 A Led Group is made of at least one LED.
 
@@ -63,7 +63,7 @@ Constant values - you must use those values
 \#define LHWTYPE_BINARY       25   
 
 
-## Service concept
+## 4. Service concept
 A Service is an application configured for your lamp that runs periodically on the chicon application server.   
 A Service is made of:
 * An id : To identify locally the service
@@ -79,7 +79,7 @@ When a service is run, your lamp will set the following attributes:
 
 Look at the [[Chic'on Smart Lamp Protocol description]] to know how this attributes values are retrieved.
 
-## Basic Algorithm
+## 5. Basic Algorithm
 The following schematic shows the algorithm in place in the Chicon Cube. It can be reuse for your own lamp.  
 
 ![Basic Algorithm](https://github.com/roiKosmic/chiconCube/blob/master/wiki/chicon%20Basic%20algorithm.png)
@@ -93,7 +93,7 @@ The following schematic shows the algorithm in place in the Chicon Cube. It can 
 The following schematic shows how the selection button works:
 ![Basic Selection Algorithm](https://github.com/roiKosmic/chiconCube/blob/master/wiki/chicon%20Basic%20selection%20algorithm.png)
 
-## Adapting the code to your lamp
+## 6. Adapting the code to your lamp
 
 If you build an new type of Chic'on lamp but you keep the same core than the Chic'on cube such as:
 * Arduino + wifi shield
@@ -106,7 +106,7 @@ Then you only need to update few lines of code:
 * You w need to update the MAXLED parameter on chiconWifiPWDM_NOSD.ino
 
 
-## Server side updates
+## 7. Server side updates
 Once you have created a new type of Chic'on lamp, you need to contact me if you want your new type of lamp work in the public chic'on server. I will need the following information:
 * Lamp type name (ex : I have alreardy created the Cube)
 * Number and type of Led Group in your lamp
