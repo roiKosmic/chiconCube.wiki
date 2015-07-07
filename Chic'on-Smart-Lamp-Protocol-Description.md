@@ -69,5 +69,6 @@ Led Group Table description, for each Led Group:
 #define LTYPE_FADDING      4   
 #define LTYPE_BLINKING     8   
 #define LTYPE_BRIGHTNESS   16   
+
 Example:
 >{"srvconfig":[{"id":49,"led":[{"id":1,"type":2}],"freq":300000},{"id":58,"led":[{"id":2,"type":4}],"freq":60000},{"id":60,"led":[{"id":3,"type":4}],"freq":120000}]}
