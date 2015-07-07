@@ -10,7 +10,8 @@ A Chic'on smart lamp requires the following things:
     * A network connection
 * Software requirements  
     * Understanding and speaking the Chic'on smart lamp protocol
-    * Managing a Service Table
+    * Managing a Services (Table of Services)
+    * Managing Led Groups (Table of Led Groups)
     * An account to a Chicon application server
 
 `Note : The Chic'on Cube is made of three LED group, a single selection button, Green and red status leds and a wifi connection. It is able to speak with the Chic'on server thanks to its Arduino UNO mother board.`  
