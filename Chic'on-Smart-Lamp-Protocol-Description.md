@@ -14,10 +14,15 @@ config flag  |     cfg        |     null        |
 Example:   
 >GET hdwWS.php?mn=eadfsf75afefefs&cfg
 
+### Run Service request
+This request is made by a chic'on lamp to ask Chic'on server to run the service. It should be triggered when the service timer expired. Indeed a service is configured with a define run frequency/
 
-A chic'on Lamp should work as this:
-1. Request config
-1. Process config
-1. Run Service (if needed)
-1. Process Service (if needed)
-1. Process led values
+             | Parameter name | Parameter value |
+-------------|----------------|-----------------|
+Magic number |     mn         |    \<string\>   |
+service id   |     srv        |    \<integer\>  |
+
+Example:   
+>GET hdwWS.php?mn=eadfsf75afefefs&srv=3
+
+## Response type
