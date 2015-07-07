@@ -88,9 +88,39 @@ Led Group Value object description
 * Key : "id"
 * Value: Id of the led Group/
 * Key : "Value"
-* Value : An table of maximum 4 integer telling how the led Group should react. Depending on the Led Group service type, the value will be interpreted differently.
+* Value : An table of maximum 3 integer telling how the led Group should react. Depending on the Led Group service type, the value will be interpreted differently.
 Look at [Led Group values](#Led Group values) section for more information
 Example
 >{"srvset":{"id":60,"led":[{"id":3,"value":[1000]}]}}
 
+### Led Group selected response
+When a Led Group selected request is sent, the server will send back a run service response with a service response object whose selected Led Group is assigned to. So please refer to the previous section.
+
 ## Led Group values
+
+### LTYPE_BINARY Led Group
+If a service is configured to have a LTYPE_BINARY led group, the value table is a single integer. 
+* 0 : The led Group is turned off.
+* 1 : The led Group is turned on
+
+### LTYPE_TRICOLOR Led Group
+If a service is configured to have a LTYPE_TRICOLOR led group, the value table is a single integer.
+* 0 : The led Group is turned off.
+* 1 : The Led Group lights in Green
+* 2 : The Led Group lights in Orange
+* 3 : The Led Group lights in Red
+
+### LTYPE_BLINKING Led Group
+If a service is configured to have a LTYPE_BLINKING led group, the value table is a single integer. 
+* Integer value represents the blinking frequency in millisecond. A value of 1000 will turn on/off the led Group every second.
+
+### LTYPE_BRIGHTNESS Led Group
+If a service is configured to have a LTYPE_BRIGHTNESS led group, the value table is a single integer.
+* Integer value is between 0 (Led Group turned off) and 255 (Led Group max brightness)
+
+### LTYPE_BRIGHTNESS Led Group
+If a service is configured to have a LTYPE_BRIGHTNESS led group, the value table is three integer.
+* First Integer (0...255) : Red Value
+* Second Integer (0...255) : Green Value
+* Third Integer (0...255) : Blue Value
+
