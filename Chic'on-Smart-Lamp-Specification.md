@@ -54,15 +54,15 @@ The following schematic shows the algorithm in place in the Chicon Cube. It can 
 
 * Init Phase : During that phase, your initialize your LED Groups, LED Tabs, your network connection and status lamp. 
 * Main loop : This loop runs for ever.
-* Config Request : If your service table is not configure, your lamp needs to ask its configuration to the Chic'on server. Look at the [[Chic'on protocol description]] for more information
-* Run Service Request : If a service timer expired, it must run. Your lamp will ask the server to run the application and will wait the response back. Look at the [[Chic'on Smart Lamp Protocol description]] for more information.
+* Config Request : If your service table is not configure, your lamp needs to ask its configuration to the Chic'on server. Look at the [[Chic'on Smart Lamp Protocol description]] for more information
+* Run Service Request : If a service timer expired, it means your lamp need to run it. Your lamp will ask the server to run the application and will wait the response back. Look at the [[Chic'on Smart Lamp Protocol description]] for more information.
 * Process Led Group: During this phase, your lamp go throug each service and looks at its type and values to set led group colors/brightness/blink...
 
 
 ## Adapting the code to your lamp
 
-Once you have defined how many led Group you have and their respected type, you will have to update the initLED() fonction of the ledProcessing.ino file. And all the subfunction to make them react as they should.
-<BR>
+Once you have defined how many led Group you have and their respected type, you will have to update the initLED() fonction of the ledProcessing.ino file. And all the subfunction to make them react as they should.   
 You will also need to update the MAXLED parameter on chiconWifiPWDM_NOSD.ino
+
 
 ## Server side updates
