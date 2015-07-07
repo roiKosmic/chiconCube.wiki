@@ -55,7 +55,12 @@ A Service is an application configured for your lamp that runs periodically on t
 A Service is made of:
 * An id : To identify locally the service
 * A led Group Table: To identify which led group is linked with this service
-* A run frequency : To know when to run the service.
+* A run frequency (Servoce Timer) : To know when to run the service.
+
+When a service is configured, your lamp will set the following attributes:  
+
+When a service is run, your lamp will set the following attributes:
+
 
 
 ## Basic Algorithm
