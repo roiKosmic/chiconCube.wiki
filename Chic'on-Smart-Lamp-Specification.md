@@ -58,10 +58,10 @@ A Service is made of:
 * A run frequency (Servoce Timer) : To know when to run the service.
 
 When a service is configured, your lamp will set the following attributes:  
-
+* Which led group are part of this service (updating its Led Group Table)
+* For each Led Group part of this service, the service type of the Led Group.
 When a service is run, your lamp will set the following attributes:
-
-
+* Values of each Led Group configured within the service.
 
 ## Basic Algorithm
 The following schematic shows the algorithm in place in the Chicon Cube. It can be reuse for your own lamp.  
