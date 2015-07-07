@@ -25,4 +25,15 @@ service id   |     srv        |    \<integer\>  |
 Example:   
 >GET hdwWS.php?mn=eadfsf75afefefs&srv=3
 
+### Led Group selected request
+This request is made by a chic'on lamp to tell Chic'on server a Led Group has been selected. The server will inform the good service and run a specific function of the service.
+
+             | Parameter name | Parameter value |
+-------------|----------------|-----------------|
+Magic number |     mn         |    \<string\>   |
+led Group id |     led        |    \<integer\>  |
+
+Example:   
+>GET hdwWS.php?mn=eadfsf75afefefs&led=1
+
 ## Response type
