@@ -27,7 +27,7 @@ service id   |     srv        |    \<integer\>  |
 Example:   
 >GET hdwWS.php?mn=eadfsf75afefefs&srv=3
 
-### Led Group selected request
+### 1.3 Led Group selected request
 This request is made by a chic'on lamp to tell Chic'on server a Led Group has been selected. The server will inform the good service and run a specific function of the service.
 
              | Parameter name | Parameter value |
@@ -38,15 +38,15 @@ led Group id |     led        |    \<integer\>  |
 Example:   
 >GET hdwWS.php?mn=eadfsf75afefefs&led=1
 
-## Response type
-### Error
+## 2. Response type
+### 2.1 Error
 In case of error server will send following JSON string:
 * Key : "error" to indicate an error occured.
 * Value: error description.    
 Example:   
 >{'error':'Bad arguments'}
 
-### Config Response
+### 2.2 Config Response
 Server will send the following JSON string to a config request:   
 * Key : "srvconfig" to indicate its a config response.
 * value : A table of all configured services.  
@@ -73,7 +73,7 @@ Led Group Table description, for each Led Group:
 Example:
 >{"srvconfig":[{"id":49,"led":[{"id":1,"type":2}],"freq":300000},{"id":58,"led":[{"id":2,"type":4}],"freq":60000},{"id":60,"led":[{"id":3,"type":4}],"freq":120000}]}
 
-### Run Service response
+### 2.3 Run Service response
 Server will send following JSON string to a run Service request:
 * Key : "srvset" to tell its a Run Service response
 * Value: service response object
@@ -94,32 +94,32 @@ Look at [Led Group values](#led-group-values) section for more information
 Example  
 >{"srvset":{"id":60,"led":[{"id":3,"value":[1000]}]}}
 
-### Led Group selected response
+### 2.4 Led Group selected response
 When a Led Group selected request is sent, the server will send back a run service response with a service response object whose selected Led Group is assigned to. So please refer to the previous section.
 
-## Led Group values
+## 3. Led Group values
 
-### LTYPE_BINARY Led Group
+### 3.1 LTYPE_BINARY Led Group
 If a service is configured to have a LTYPE_BINARY led group, the value table is a single integer. 
 * 0 : The led Group is turned off.
 * 1 : The led Group is turned on
 
-### LTYPE_TRICOLOR Led Group
+### 3.2 LTYPE_TRICOLOR Led Group
 If a service is configured to have a LTYPE_TRICOLOR led group, the value table is a single integer.
 * 0 : The led Group is turned off.
 * 1 : The Led Group lights in Green
 * 2 : The Led Group lights in Orange
 * 3 : The Led Group lights in Red
 
-### LTYPE_BLINKING Led Group
+### 3.3 LTYPE_BLINKING Led Group
 If a service is configured to have a LTYPE_BLINKING led group, the value table is a single integer. 
 * Integer value represents the blinking frequency in millisecond. A value of 1000 will turn on/off the led Group every second.
 
-### LTYPE_BRIGHTNESS Led Group
+### 3.4 LTYPE_BRIGHTNESS Led Group
 If a service is configured to have a LTYPE_BRIGHTNESS led group, the value table is a single integer.
 * Integer value is between 0 (Led Group turned off) and 255 (Led Group max brightness)
 
-### LTYPE_BRIGHTNESS Led Group
+### 3.5 LTYPE_BRIGHTNESS Led Group
 If a service is configured to have a LTYPE_BRIGHTNESS led group, the value table is three integer.
 * First Integer (0...255) : Red Value
 * Second Integer (0...255) : Green Value
