@@ -89,7 +89,8 @@ Led Group Value object description
 * Value: Id of the led Group/
 * Key : "Value"
 * Value : An table of maximum 4 integer telling how the led Group should react. Depending on the Led Group service type, the value will be interpreted differently.
-
+Look at [[Led Group values]] section for more information
 Example
 >{"srvset":{"id":60,"led":[{"id":3,"value":[1000]}]}}
 
+## Led Group values
