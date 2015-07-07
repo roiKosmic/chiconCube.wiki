@@ -18,11 +18,20 @@ For example the Chicon Cube I have made has three LHWTYPE_FADDING led group. Eac
 
 The following table shows the relationship between Led Group Type and their capabilities:  
 
-dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  | bar
-baz | baz  | baz
+                 | LTYPE_BINARY | LTYPE_TRICOLOR | LTYPE_FADDING | LTYPE_BLINKING | LTYPE_BRIGHTNESS
+-----------------|--------------|----------------|---------------|----------------|-----------------
+LHWTYPE_FADDING  |      x       |       x        |       x       |       x        |       x
+LHWTYPE_TICOLOR  |      x       |       x        |               |       x        |       x
+LHWTYPE_BINARY   |      x       |                |               |       x        |       
+
+For example, as the Chicon cube is made of LHWTYPE_FADDING led group, it has all capabilities.
+
+## Service concept
+
+
+## Basic Algorithm
+
+
 ## Adapting the code to your lamp
 
 Once you have defined how many led Group you have and their respected type, you will have to update the initLED() fonction of the ledProcessing.ino file. And all the subfunction to make them react as they should.
