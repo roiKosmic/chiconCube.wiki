@@ -17,6 +17,7 @@ This three type of Led group has the following capabilities:
 For example the Chicon Cube I have made has three LHWTYPE_FADDING led group. Each group is made of a single RGB led.
 
 The following table shows the relationship between Led Group Type and their capabilities:
+### Table
 dog | bird | cat
 ----|------|----
 foo | foo  | foo
