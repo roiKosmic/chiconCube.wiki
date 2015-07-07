@@ -6,12 +6,13 @@ A Chic'on smart lamp requires the following things:
 * Physical requirements
     * At least one LED Group
     * At least one selection button
+    * Status led are highly recommended but not mandatory
     * A network connection
 * Software requirements  
     * Understanding and speaking the Chic'on smart lamp protocol
     * An account to a Chicon application server
 
-`Note : The Chic'on Cube is made of three LED group, a single selection button and a wifi connection. It is able to speak with the Chic'on server thanks to its Arduino UNO mother board.`  
+`Note : The Chic'on Cube is made of three LED group, a single selection button, Green and red status leds and a wifi connection. It is able to speak with the Chic'on server thanks to its Arduino UNO mother board.`  
 `Note : To have an account to a chic'on application server, you can register for free at http://www.chicon.fr/ or run your own instance. Sources available here`
 
 ## Led Group Concept
