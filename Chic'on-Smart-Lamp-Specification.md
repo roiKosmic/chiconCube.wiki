@@ -7,7 +7,7 @@ A Chic'on smart lamp requires the following things:
 * Software requirements  
     * Understanding and speaking the Chic'on smart lamp protocol
 
-`Note : The Chic'on Cube is made of three LED group, a single selection button and a wifi connection.`
+`Note : The Chic'on Cube is made of three LED group, a single selection button and a wifi connection. It is able to speak with the Chic'on server thanks to its Arduino UNO mother board`
 
 ## Led Group Concept
 A chic'on Smart lamp is made of led Group.
