@@ -49,7 +49,7 @@ LHWTYPE_BINARY   |      x       |                |               |       x      
 
 ## Basic Algorithm
 
-
+![Basic Algorithm](https://github.com/roiKosmic/chiconCube/blob/master/wiki/chicon%20Basic%20algorithm.png)
 
 ## Adapting the code to your lamp
 
