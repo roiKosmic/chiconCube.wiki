@@ -119,8 +119,8 @@ If a service is configured to have a LTYPE_BLINKING led group, the value table i
 If a service is configured to have a LTYPE_BRIGHTNESS led group, the value table is a single integer.
 * Integer value is between 0 (Led Group turned off) and 255 (Led Group max brightness)
 
-### 3.5 LTYPE_BRIGHTNESS Led Group
-If a service is configured to have a LTYPE_BRIGHTNESS led group, the value table is three integer.
+### 3.5 LTYPE_FADDING Led Group
+If a service is configured to have a LTYPE_FADDING led group, the value table is three integer.
 * First Integer (0...255) : Red Value
 * Second Integer (0...255) : Green Value
 * Third Integer (0...255) : Blue Value
