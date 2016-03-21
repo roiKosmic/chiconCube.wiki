@@ -108,5 +108,5 @@ Then you only need to update few lines of code:
 
 ## 7. Server side updates
 Once you have created a new type of Chic'on lamp, you need to contact me if you want your new type of lamp work in the public chic'on server. I will need the following information:
-* Lamp type name (ex : I have alreardy created the Cube)
+* Lamp type name (ex : I have alreardy created the Cube and virtual lamp in v2)
 * Number and type of Led Group in your lamp
