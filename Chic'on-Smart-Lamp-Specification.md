@@ -17,7 +17,7 @@ A Chic'on smart lamp requires the following things:
     * An account to a Chicon application server
 
 `Note : The Chic'on Cube is made of three LED group, a single selection button, Green and red status leds and a wifi connection. It is able to speak with the Chic'on server thanks to its Arduino UNO mother board.`  
-`Note : To have an account to a chic'on application server, you can register for free at http://www.chicon.fr/ or run your own instance. Sources available here`
+`Note : To have an account to a chic'on application server, you can register for free at http://www.chicon.fr/ (deprecated please run your own chicon server ) or run your own instance. Sources available in the repo`
 
 ## 2. Led Group Concept
 A chic'on Smart lamp is made of led Group.
